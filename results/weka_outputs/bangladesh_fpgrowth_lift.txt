@@ -1,0 +1,27 @@
+FPGrowth found 162 rules (displaying top 20)
+
+ 1. [Turmeric_roots=1, Soya_bean_oil=1, Garlic=1]: 2621 ==> [Rice_grain=1, Onions=1, Cumin_seed=1]: 1938   conf:(0.74) <lift:(1.17)> lev:(0.07) conv:(1.4) 
+ 2. [Rice_grain=1, Onions=1, Cumin_seed=1]: 2370 ==> [Turmeric_roots=1, Soya_bean_oil=1, Garlic=1]: 1938   conf:(0.82) <lift:(1.17)> lev:(0.07) conv:(1.64) 
+ 3. [Rice_grain=1, Onions=1, Soya_bean_oil=1, Cumin_seed=1]: 2346 ==> [Turmeric_roots=1, Garlic=1]: 1938   conf:(0.83) <lift:(1.17)> lev:(0.07) conv:(1.67) 
+ 4. [Turmeric_roots=1, Garlic=1]: 2649 ==> [Rice_grain=1, Onions=1, Soya_bean_oil=1, Cumin_seed=1]: 1938   conf:(0.73) <lift:(1.17)> lev:(0.07) conv:(1.39) 
+ 5. [Turmeric_roots=1, Soya_bean_oil=1, Garlic=1]: 2621 ==> [Onions=1, Cumin_seed=1]: 1941   conf:(0.74) <lift:(1.17)> lev:(0.07) conv:(1.4) 
+ 6. [Onions=1, Cumin_seed=1]: 2377 ==> [Turmeric_roots=1, Soya_bean_oil=1, Garlic=1]: 1941   conf:(0.82) <lift:(1.17)> lev:(0.07) conv:(1.63) 
+ 7. [Rice_grain=1, Turmeric_roots=1, Soya_bean_oil=1, Garlic=1]: 2617 ==> [Onions=1, Cumin_seed=1]: 1938   conf:(0.74) <lift:(1.17)> lev:(0.07) conv:(1.4) 
+ 8. [Onions=1, Cumin_seed=1]: 2377 ==> [Rice_grain=1, Turmeric_roots=1, Soya_bean_oil=1, Garlic=1]: 1938   conf:(0.82) <lift:(1.17)> lev:(0.07) conv:(1.62) 
+ 9. [Soya_bean_oil=1, Garlic=1]: 2638 ==> [Rice_grain=1, Onions=1, Turmeric_roots=1, Cumin_seed=1]: 1938   conf:(0.73) <lift:(1.16)> lev:(0.07) conv:(1.39) 
+10. [Rice_grain=1, Onions=1, Turmeric_roots=1, Cumin_seed=1]: 2359 ==> [Soya_bean_oil=1, Garlic=1]: 1938   conf:(0.82) <lift:(1.16)> lev:(0.07) conv:(1.65) 
+11. [Turmeric_roots=1, Garlic=1]: 2649 ==> [Onions=1, Soya_bean_oil=1, Cumin_seed=1]: 1941   conf:(0.73) <lift:(1.16)> lev:(0.07) conv:(1.39) 
+12. [Onions=1, Soya_bean_oil=1, Cumin_seed=1]: 2353 ==> [Turmeric_roots=1, Garlic=1]: 1941   conf:(0.82) <lift:(1.16)> lev:(0.07) conv:(1.66) 
+13. [Rice_grain=1, Turmeric_roots=1, Garlic=1]: 2645 ==> [Onions=1, Soya_bean_oil=1, Cumin_seed=1]: 1938   conf:(0.73) <lift:(1.16)> lev:(0.07) conv:(1.39) 
+14. [Onions=1, Soya_bean_oil=1, Cumin_seed=1]: 2353 ==> [Rice_grain=1, Turmeric_roots=1, Garlic=1]: 1938   conf:(0.82) <lift:(1.16)> lev:(0.07) conv:(1.66) 
+15. [Rice_grain=1, Onions=1, Cumin_seed=1]: 2370 ==> [Soya_bean_oil=1, Garlic=1]: 1946   conf:(0.82) <lift:(1.16)> lev:(0.07) conv:(1.64) 
+16. [Soya_bean_oil=1, Garlic=1]: 2638 ==> [Rice_grain=1, Onions=1, Cumin_seed=1]: 1946   conf:(0.74) <lift:(1.16)> lev:(0.07) conv:(1.39) 
+17. [Soya_bean_oil=1, Garlic=1]: 2638 ==> [Onions=1, Turmeric_roots=1, Cumin_seed=1]: 1941   conf:(0.74) <lift:(1.16)> lev:(0.07) conv:(1.39) 
+18. [Onions=1, Turmeric_roots=1, Cumin_seed=1]: 2366 ==> [Soya_bean_oil=1, Garlic=1]: 1941   conf:(0.82) <lift:(1.16)> lev:(0.07) conv:(1.64) 
+19. [Rice_grain=1, Soya_bean_oil=1, Garlic=1]: 2634 ==> [Onions=1, Turmeric_roots=1, Cumin_seed=1]: 1938   conf:(0.74) <lift:(1.16)> lev:(0.07) conv:(1.39) 
+20. [Onions=1, Turmeric_roots=1, Cumin_seed=1]: 2366 ==> [Rice_grain=1, Soya_bean_oil=1, Garlic=1]: 1938   conf:(0.82) <lift:(1.16)> lev:(0.07) conv:(1.63) 
+
+=== Evaluation ===
+
+Elapsed time: 0.5s
+

@@ -1,0 +1,15 @@
+# Datele brute FAO GIFT (se descarca de pe portalul FAO)
+data_raw/
+
+# Fisiere temporare si cache Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Fisiere de sistem si fisiere temporare locale
+.DS_Store
+Thumbs.db
+_combined_*.txt
+*_old.*

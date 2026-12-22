@@ -1,0 +1,27 @@
+FPGrowth found 54 rules (displaying top 20)
+
+ 1. [Sunflower_seed_oil=1, Carrots=1, Vegetables_and_vegetable_products=1]: 5470 ==> [Onions=1, Celeries=1]: 4039   conf:(0.74) <lift:(1.63)> lev:(0.16) conv:(2.09) 
+ 2. [Onions=1, Celeries=1]: 4387 ==> [Sunflower_seed_oil=1, Carrots=1, Vegetables_and_vegetable_products=1]: 4039   conf:(0.92) <lift:(1.63)> lev:(0.16) conv:(5.45) 
+ 3. [Sunflower_seed_oil=1, Onions=1, Carrots=1, Vegetables_and_vegetable_products=1]: 5353 ==> [Celeries=1]: 4039   conf:(0.75) <lift:(1.62)> lev:(0.16) conv:(2.18) 
+ 4. [Celeries=1]: 4496 ==> [Sunflower_seed_oil=1, Onions=1, Carrots=1, Vegetables_and_vegetable_products=1]: 4039   conf:(0.9) <lift:(1.62)> lev:(0.16) conv:(4.38) 
+ 5. [Sunflower_seed_oil=1, Carrots=1, Vegetables_and_vegetable_products=1]: 5470 ==> [Celeries=1]: 4123   conf:(0.75) <lift:(1.62)> lev:(0.16) conv:(2.17) 
+ 6. [Celeries=1]: 4496 ==> [Sunflower_seed_oil=1, Carrots=1, Vegetables_and_vegetable_products=1]: 4123   conf:(0.92) <lift:(1.62)> lev:(0.16) conv:(5.22) 
+ 7. [Onions=1, Carrots=1, Vegetables_and_vegetable_products=1]: 5782 ==> [Sunflower_seed_oil=1, Celeries=1]: 4039   conf:(0.7) <lift:(1.59)> lev:(0.15) conv:(1.86) 
+ 8. [Sunflower_seed_oil=1, Celeries=1]: 4256 ==> [Onions=1, Carrots=1, Vegetables_and_vegetable_products=1]: 4039   conf:(0.95) <lift:(1.59)> lev:(0.15) conv:(7.84) 
+ 9. [Sunflower_seed_oil=1, Onions=1, Vegetables_and_vegetable_products=1]: 5491 ==> [Carrots=1, Celeries=1]: 4039   conf:(0.74) <lift:(1.58)> lev:(0.15) conv:(2.02) 
+10. [Carrots=1, Celeries=1]: 4493 ==> [Sunflower_seed_oil=1, Onions=1, Vegetables_and_vegetable_products=1]: 4039   conf:(0.9) <lift:(1.58)> lev:(0.15) conv:(4.26) 
+11. [Sunflower_seed_oil=1, Onions=1, Vegetables_and_vegetable_products=1]: 5491 ==> [Celeries=1]: 4039   conf:(0.74) <lift:(1.58)> lev:(0.15) conv:(2.02) 
+12. [Celeries=1]: 4496 ==> [Sunflower_seed_oil=1, Onions=1, Vegetables_and_vegetable_products=1]: 4039   conf:(0.9) <lift:(1.58)> lev:(0.15) conv:(4.24) 
+13. [Onions=1, Carrots=1, Celeries=1]: 4386 ==> [Sunflower_seed_oil=1, Vegetables_and_vegetable_products=1]: 4039   conf:(0.92) <lift:(1.58)> lev:(0.15) conv:(5.26) 
+14. [Sunflower_seed_oil=1, Vegetables_and_vegetable_products=1]: 5631 ==> [Onions=1, Carrots=1, Celeries=1]: 4039   conf:(0.72) <lift:(1.58)> lev:(0.15) conv:(1.93) 
+15. [Sunflower_seed_oil=1, Vegetables_and_vegetable_products=1]: 5631 ==> [Onions=1, Celeries=1]: 4039   conf:(0.72) <lift:(1.58)> lev:(0.15) conv:(1.93) 
+16. [Onions=1, Celeries=1]: 4387 ==> [Sunflower_seed_oil=1, Vegetables_and_vegetable_products=1]: 4039   conf:(0.92) <lift:(1.58)> lev:(0.15) conv:(5.25) 
+17. [Carrots=1, Celeries=1]: 4493 ==> [Sunflower_seed_oil=1, Vegetables_and_vegetable_products=1]: 4123   conf:(0.92) <lift:(1.57)> lev:(0.16) conv:(5.05) 
+18. [Sunflower_seed_oil=1, Vegetables_and_vegetable_products=1]: 5631 ==> [Carrots=1, Celeries=1]: 4123   conf:(0.73) <lift:(1.57)> lev:(0.16) conv:(2) 
+19. [Celeries=1]: 4496 ==> [Sunflower_seed_oil=1, Vegetables_and_vegetable_products=1]: 4123   conf:(0.92) <lift:(1.57)> lev:(0.16) conv:(5.02) 
+20. [Sunflower_seed_oil=1, Vegetables_and_vegetable_products=1]: 5631 ==> [Celeries=1]: 4123   conf:(0.73) <lift:(1.57)> lev:(0.16) conv:(2) 
+
+=== Evaluation ===
+
+Elapsed time: 0.756s
+

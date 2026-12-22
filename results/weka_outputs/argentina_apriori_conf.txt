@@ -1,0 +1,48 @@
+=== Run information ===
+
+Scheme:       weka.associations.Apriori -N 20 -T 0 -C 0.5 -D 0.05 -U 1.0 -M 0.1 -S -1.0 -Z -c -1
+Relation:     FAO_Argentina_Consumption
+Instances:    26022
+Attributes:   128
+              [list of attributes omitted]
+=== Associator model (full training set) ===
+
+
+Apriori
+=======
+
+Minimum support: 0.2 (5204 instances)
+Minimum metric <confidence>: 0.5
+Number of cycles performed: 16
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 16
+
+Size of set of large itemsets L(2): 17
+
+Size of set of large itemsets L(3): 2
+
+Best rules found:
+
+ 1. Wheat_bread_and_rolls=1 Mate_infusion=1 7050 ==> White_sugar=1 5635    <conf:(0.8)> lift:(1.36) lev:(0.06) [1486] conv:(2.05)
+ 2. Mate_infusion=1 10559 ==> White_sugar=1 7816    <conf:(0.74)> lift:(1.26) lev:(0.06) [1602] conv:(1.58)
+ 3. Wheat_bread_and_rolls=1 Sunflower_seed_oil=1 8430 ==> White_sugar=1 6140    <conf:(0.73)> lift:(1.24) lev:(0.05) [1178] conv:(1.51)
+ 4. Wheat_bread_and_rolls=1 14263 ==> White_sugar=1 10313    <conf:(0.72)> lift:(1.23) lev:(0.07) [1919] conv:(1.49)
+ 5. White_sugar=1 Mate_infusion=1 7816 ==> Wheat_bread_and_rolls=1 5635    <conf:(0.72)> lift:(1.32) lev:(0.05) [1350] conv:(1.62)
+ 6. White_sugar=1 Sunflower_seed_oil=1 9107 ==> Wheat_bread_and_rolls=1 6140    <conf:(0.67)> lift:(1.23) lev:(0.04) [1148] conv:(1.39)
+ 7. White_sugar=1 15314 ==> Wheat_bread_and_rolls=1 10313    <conf:(0.67)> lift:(1.23) lev:(0.07) [1919] conv:(1.38)
+ 8. Onions=1 9906 ==> White_sugar=1 6661    <conf:(0.67)> lift:(1.14) lev:(0.03) [831] conv:(1.26)
+ 9. Mate_infusion=1 10559 ==> Wheat_bread_and_rolls=1 7050    <conf:(0.67)> lift:(1.22) lev:(0.05) [1262] conv:(1.36)
+10. Potatoes=1 9174 ==> White_sugar=1 6014    <conf:(0.66)> lift:(1.11) lev:(0.02) [615] conv:(1.19)
+11. Hen_eggs=1 8576 ==> White_sugar=1 5596    <conf:(0.65)> lift:(1.11) lev:(0.02) [549] conv:(1.18)
+12. Sunflower_seed_oil=1 14118 ==> White_sugar=1 9107    <conf:(0.65)> lift:(1.1) lev:(0.03) [798] conv:(1.16)
+13. Cow=1 8496 ==> White_sugar=1 5463    <conf:(0.64)> lift:(1.09) lev:(0.02) [463] conv:(1.15)
+14. Hen_eggs=1 8576 ==> Sunflower_seed_oil=1 5459    <conf:(0.64)> lift:(1.17) lev:(0.03) [806] conv:(1.26)
+15. Onions=1 9906 ==> Wheat_bread_and_rolls=1 6267    <conf:(0.63)> lift:(1.15) lev:(0.03) [837] conv:(1.23)
+16. Onions=1 9906 ==> Sunflower_seed_oil=1 6182    <conf:(0.62)> lift:(1.15) lev:(0.03) [807] conv:(1.22)
+17. Cow=1 8496 ==> Sunflower_seed_oil=1 5274    <conf:(0.62)> lift:(1.14) lev:(0.03) [664] conv:(1.21)
+18. Potatoes=1 9174 ==> Sunflower_seed_oil=1 5670    <conf:(0.62)> lift:(1.14) lev:(0.03) [692] conv:(1.2)
+19. Cow=1 8496 ==> Wheat_bread_and_rolls=1 5247    <conf:(0.62)> lift:(1.13) lev:(0.02) [590] conv:(1.18)
+20. Potatoes=1 9174 ==> Wheat_bread_and_rolls=1 5535    <conf:(0.6)> lift:(1.1) lev:(0.02) [506] conv:(1.14)
+

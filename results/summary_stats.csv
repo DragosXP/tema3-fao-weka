@@ -1,0 +1,4 @@
+Tara,Subiecti,Varsta_medie,Interval_varsta,Procent_femei,Randuri_brute,Randuri_lipsa_item,Randuri_apa_sare_excluse,Tranzactii_zile,Itemi_unici_brut,Itemi_finali_ARFF,Medie_alimente_zi,Mediana_alimente_zi,Std_alimente_zi,Max_alimente_zi,Sparsity_pct,Medie_kcal_zi,ARFF_KB
+Romania,1382,46.3,19-92,53.8,257952,0,31768,9663,398,140,18.46,19.0,5.96,43,86.81,2125.0,1016.1
+Bangladesh,3457,24.2,0-105,49.9,78010,0,9506,3740,150,75,11.99,12.0,3.02,21,84.01,1702.0,244.4
+Argentina,21185,18.6,0-103,51.8,370671,0,41810,26022,506,128,11.59,12.0,4.85,34,90.95,1549.0,1729.0

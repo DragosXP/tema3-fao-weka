@@ -1,0 +1,27 @@
+FPGrowth found 34 rules (displaying top 20)
+
+ 1. [Onions=1]: 9906 ==> [Sweet_peppers=1]: 4503   conf:(0.45) <lift:(2.51)> lev:(0.1) conv:(1.5) 
+ 2. [Sweet_peppers=1]: 4721 ==> [Onions=1]: 4503   conf:(0.95) <lift:(2.51)> lev:(0.1) conv:(13.35) 
+ 3. [Onions=1]: 9906 ==> [Tomato_puree=1]: 4008   conf:(0.4) <lift:(2.05)> lev:(0.08) conv:(1.35) 
+ 4. [Tomato_puree=1]: 5135 ==> [Onions=1]: 4008   conf:(0.78) <lift:(2.05)> lev:(0.08) conv:(2.82) 
+ 5. [Onions=1]: 9906 ==> [Carrots=1]: 4406   conf:(0.44) <lift:(1.85)> lev:(0.08) conv:(1.37) 
+ 6. [Carrots=1]: 6263 ==> [Onions=1]: 4406   conf:(0.7) <lift:(1.85)> lev:(0.08) conv:(2.09) 
+ 7. [White_sugar=1]: 15314 ==> [Tea_beverages=1]: 4491   conf:(0.29) <lift:(1.53)> lev:(0.06) conv:(1.14) 
+ 8. [Tea_beverages=1]: 4976 ==> [White_sugar=1]: 4491   conf:(0.9) <lift:(1.53)> lev:(0.06) conv:(4.21) 
+ 9. [Onions=1]: 9906 ==> [Potatoes=1]: 4836   conf:(0.49) <lift:(1.38)> lev:(0.05) conv:(1.26) 
+10. [Potatoes=1]: 9174 ==> [Onions=1]: 4836   conf:(0.53) <lift:(1.38)> lev:(0.05) conv:(1.31) 
+11. [Potatoes=1]: 9174 ==> [Cow=1]: 4069   conf:(0.44) <lift:(1.36)> lev:(0.04) conv:(1.21) 
+12. [Cow=1]: 8496 ==> [Potatoes=1]: 4069   conf:(0.48) <lift:(1.36)> lev:(0.04) conv:(1.24) 
+13. [Wheat_bread_and_rolls=1, Mate_infusion=1]: 7050 ==> [White_sugar=1]: 5635   conf:(0.8) <lift:(1.36)> lev:(0.06) conv:(2.05) 
+14. [White_sugar=1]: 15314 ==> [Wheat_bread_and_rolls=1, Mate_infusion=1]: 5635   conf:(0.37) <lift:(1.36)> lev:(0.06) conv:(1.15) 
+15. [White_sugar=1, Wheat_bread_and_rolls=1]: 10313 ==> [Mate_infusion=1]: 5635   conf:(0.55) <lift:(1.35)> lev:(0.06) conv:(1.31) 
+16. [Mate_infusion=1]: 10559 ==> [White_sugar=1, Wheat_bread_and_rolls=1]: 5635   conf:(0.53) <lift:(1.35)> lev:(0.06) conv:(1.29) 
+17. [Wheat_bread_and_rolls=1]: 14263 ==> [White_sugar=1, Mate_infusion=1]: 5635   conf:(0.4) <lift:(1.32)> lev:(0.05) conv:(1.16) 
+18. [White_sugar=1, Mate_infusion=1]: 7816 ==> [Wheat_bread_and_rolls=1]: 5635   conf:(0.72) <lift:(1.32)> lev:(0.05) conv:(1.62) 
+19. [Onions=1]: 9906 ==> [Cow=1]: 4150   conf:(0.42) <lift:(1.28)> lev:(0.04) conv:(1.16) 
+20. [Cow=1]: 8496 ==> [Onions=1]: 4150   conf:(0.49) <lift:(1.28)> lev:(0.04) conv:(1.21) 
+
+=== Evaluation ===
+
+Elapsed time: 1.611s
+

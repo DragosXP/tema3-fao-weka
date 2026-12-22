@@ -1,0 +1,13 @@
+Tara,minSupport,minConfidence,FPGrowth_sec,FPGrowth_rules,FPGrowth_status,Apriori_sec,Apriori_rules,Apriori_status,Speedup_x
+Romania,0.4,0.8,0.971,20,OK,1.573,20,OK,1.62
+Romania,0.3,0.8,1.073,20,OK,2.145,20,OK,2.0
+Romania,0.25,0.8,1.067,20,OK,2.675,20,OK,2.51
+Romania,0.2,0.8,1.358,20,OK,3.77,20,OK,2.78
+Bangladesh,0.5,0.85,0.842,20,OK,1.051,20,OK,1.25
+Bangladesh,0.35,0.85,0.886,20,OK,1.203,20,OK,1.36
+Bangladesh,0.25,0.85,0.892,20,OK,1.419,20,OK,1.59
+Bangladesh,0.2,0.85,1.007,20,OK,1.676,20,OK,1.66
+Argentina,0.2,0.5,1.121,20,OK,2.191,20,OK,1.95
+Argentina,0.15,0.5,1.304,20,OK,2.48,20,OK,1.9
+Argentina,0.1,0.5,1.562,20,OK,4.255,20,OK,2.72
+Argentina,0.08,0.5,1.629,20,OK,5.262,20,OK,3.23

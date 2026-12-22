@@ -1,0 +1,124 @@
+=== Run information ===
+
+Scheme:       weka.associations.Apriori -N 20 -T 0 -C 0.85 -D 0.05 -U 1.0 -M 0.25 -S -1.0 -Z -c -1
+Relation:     FAO_Bangladesh_Consumption
+Instances:    3740
+Attributes:   75
+              Rice_grain
+              Onions
+              Turmeric_roots
+              Soya_bean_oil
+              Paprika_powder
+              Garlic
+              Chili_peppers
+              Potatoes
+              Cumin_seed
+              Ginger_roots
+              Wheat_flour_white
+              Lentils_dry
+              White_sugar
+              Hen_eggs
+              Aubergines
+              Coriander_seed
+              Freshwater_fish
+              Tilapias_and_similar
+              Cardamom_fruit
+              Chicken_fresh_meat
+              Tomatoes
+              Seed_oils
+              Runner_beans_with_pods
+              Cauliflowers
+              Cow_milk
+              Cinnamon_bark
+              Pangas_catfishes
+              Milk_powder
+              Dried_fish
+              Hilsa_shad
+              Biscuits
+              Cow
+              Freshwater_shrimps_or_prawns
+              Barbs
+              Common_banana
+              Pointed_gourds
+              Papayas
+              Chickpeas_dry
+              Snakeheads_Murrels
+              Stems_stalks_eaten_as_vegetables
+              Condensed_milk_sometimes_with_added_sugars
+              Leavened_bread_and_similar
+              Spinaches_and_similar
+              Taros
+              Silver_carp
+              White_cabbage
+              Loofah
+              Bottle_gourds
+              Leafy_vegetables
+              Radishes
+              Sopropos
+              Pumpkins
+              Catfishes_freshwater
+              Amaranth_leaves
+              Duck_eggs
+              Climbing_perch
+              Plantains
+              Okra
+              Carrots
+              Wheat_semolina
+              Coriander_leaves
+              Rice
+              Other_seeds_including_elsewhere_non_listed_oilseeds_and_other_seeds
+              Cucumbers
+              Kakrol
+              Mangoes
+              Alocasia
+              Taro_leaves
+              Mustard_seeds
+              Spinaches
+              Carp
+              Carps
+              Striped_snakehead
+              Labeo_carps_generic
+              Yoghurt
+=== Associator model (full training set) ===
+
+
+Apriori
+=======
+
+Minimum support: 0.9 (3366 instances)
+Minimum metric <confidence>: 0.85
+Number of cycles performed: 2
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 4
+
+Size of set of large itemsets L(2): 6
+
+Size of set of large itemsets L(3): 4
+
+Size of set of large itemsets L(4): 1
+
+Best rules found:
+
+ 1. Turmeric_roots=1 3603 ==> Rice_grain=1 3592    <conf:(1)> lift:(1.02) lev:(0.02) [78] conv:(7.47)
+ 2. Onions=1 Turmeric_roots=1 3579 ==> Rice_grain=1 3568    <conf:(1)> lift:(1.02) lev:(0.02) [77] conv:(7.42)
+ 3. Turmeric_roots=1 Soya_bean_oil=1 3548 ==> Rice_grain=1 3537    <conf:(1)> lift:(1.02) lev:(0.02) [77] conv:(7.35)
+ 4. Onions=1 Turmeric_roots=1 Soya_bean_oil=1 3524 ==> Rice_grain=1 3513    <conf:(1)> lift:(1.02) lev:(0.02) [76] conv:(7.3)
+ 5. Onions=1 Soya_bean_oil=1 3550 ==> Rice_grain=1 3538    <conf:(1)> lift:(1.02) lev:(0.02) [76] conv:(6.79)
+ 6. Onions=1 3611 ==> Rice_grain=1 3597    <conf:(1)> lift:(1.02) lev:(0.02) [75] conv:(5.99)
+ 7. Soya_bean_oil=1 3584 ==> Rice_grain=1 3569    <conf:(1)> lift:(1.02) lev:(0.02) [74] conv:(5.57)
+ 8. Turmeric_roots=1 3603 ==> Onions=1 3579    <conf:(0.99)> lift:(1.03) lev:(0.03) [100] conv:(4.97)
+ 9. Rice_grain=1 Turmeric_roots=1 3592 ==> Onions=1 3568    <conf:(0.99)> lift:(1.03) lev:(0.03) [99] conv:(4.96)
+10. Turmeric_roots=1 Soya_bean_oil=1 3548 ==> Onions=1 3524    <conf:(0.99)> lift:(1.03) lev:(0.03) [98] conv:(4.9)
+11. Rice_grain=1 Turmeric_roots=1 Soya_bean_oil=1 3537 ==> Onions=1 3513    <conf:(0.99)> lift:(1.03) lev:(0.03) [97] conv:(4.88)
+12. Rice_grain=1 Onions=1 Soya_bean_oil=1 3538 ==> Turmeric_roots=1 3513    <conf:(0.99)> lift:(1.03) lev:(0.03) [104] conv:(4.98)
+13. Onions=1 Soya_bean_oil=1 3550 ==> Turmeric_roots=1 3524    <conf:(0.99)> lift:(1.03) lev:(0.03) [104] conv:(4.82)
+14. Rice_grain=1 Onions=1 3597 ==> Turmeric_roots=1 3568    <conf:(0.99)> lift:(1.03) lev:(0.03) [102] conv:(4.39)
+15. Rice_grain=1 Soya_bean_oil=1 3569 ==> Onions=1 3538    <conf:(0.99)> lift:(1.03) lev:(0.02) [92] conv:(3.85)
+16. Onions=1 3611 ==> Turmeric_roots=1 3579    <conf:(0.99)> lift:(1.03) lev:(0.03) [100] conv:(4.01)
+17. Rice_grain=1 Soya_bean_oil=1 3569 ==> Turmeric_roots=1 3537    <conf:(0.99)> lift:(1.03) lev:(0.03) [98] conv:(3.96)
+18. Soya_bean_oil=1 3584 ==> Onions=1 3550    <conf:(0.99)> lift:(1.03) lev:(0.02) [89] conv:(3.53)
+19. Turmeric_roots=1 3603 ==> Rice_grain=1 Onions=1 3568    <conf:(0.99)> lift:(1.03) lev:(0.03) [102] conv:(3.83)
+20. Turmeric_roots=1 Soya_bean_oil=1 3548 ==> Rice_grain=1 Onions=1 3513    <conf:(0.99)> lift:(1.03) lev:(0.03) [100] conv:(3.77)
+

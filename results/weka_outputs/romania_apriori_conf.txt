@@ -1,0 +1,48 @@
+=== Run information ===
+
+Scheme:       weka.associations.Apriori -N 20 -T 0 -C 0.8 -D 0.05 -U 1.0 -M 0.25 -S -1.0 -Z -c -1
+Relation:     FAO_Romania_Consumption
+Instances:    9663
+Attributes:   140
+              [list of attributes omitted]
+=== Associator model (full training set) ===
+
+
+Apriori
+=======
+
+Minimum support: 0.65 (6281 instances)
+Minimum metric <confidence>: 0.8
+Number of cycles performed: 7
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 4
+
+Size of set of large itemsets L(2): 6
+
+Size of set of large itemsets L(3): 3
+
+Best rules found:
+
+ 1. Sunflower_seed_oil=1 Carrots=1 6844 ==> Onions=1 6704    <conf:(0.98)> lift:(1.17) lev:(0.1) [980] conv:(7.95)
+ 2. Wheat_bread_and_rolls=1 Carrots=1 6461 ==> Onions=1 6307    <conf:(0.98)> lift:(1.17) lev:(0.09) [903] conv:(6.82)
+ 3. Carrots=1 7529 ==> Onions=1 7326    <conf:(0.97)> lift:(1.16) lev:(0.11) [1029] conv:(6.04)
+ 4. Wheat_bread_and_rolls=1 Onions=1 6964 ==> Sunflower_seed_oil=1 6404    <conf:(0.92)> lift:(1.06) lev:(0.04) [345] conv:(1.61)
+ 5. Onions=1 8081 ==> Sunflower_seed_oil=1 7416    <conf:(0.92)> lift:(1.05) lev:(0.04) [386] conv:(1.58)
+ 6. Onions=1 Carrots=1 7326 ==> Sunflower_seed_oil=1 6704    <conf:(0.92)> lift:(1.05) lev:(0.03) [330] conv:(1.53)
+ 7. Carrots=1 7529 ==> Sunflower_seed_oil=1 6844    <conf:(0.91)> lift:(1.04) lev:(0.03) [294] conv:(1.43)
+ 8. Onions=1 8081 ==> Carrots=1 7326    <conf:(0.91)> lift:(1.16) lev:(0.11) [1029] conv:(2.36)
+ 9. Wheat_bread_and_rolls=1 Onions=1 6964 ==> Carrots=1 6307    <conf:(0.91)> lift:(1.16) lev:(0.09) [880] conv:(2.34)
+10. Sunflower_seed_oil=1 Onions=1 7416 ==> Carrots=1 6704    <conf:(0.9)> lift:(1.16) lev:(0.1) [925] conv:(2.3)
+11. Sunflower_seed_oil=1 Wheat_bread_and_rolls=1 7115 ==> Onions=1 6404    <conf:(0.9)> lift:(1.08) lev:(0.05) [453] conv:(1.64)
+12. Carrots=1 7529 ==> Sunflower_seed_oil=1 Onions=1 6704    <conf:(0.89)> lift:(1.16) lev:(0.1) [925] conv:(2.12)
+13. Sunflower_seed_oil=1 8406 ==> Onions=1 7416    <conf:(0.88)> lift:(1.05) lev:(0.04) [386] conv:(1.39)
+14. Wheat_bread_and_rolls=1 8131 ==> Sunflower_seed_oil=1 7115    <conf:(0.88)> lift:(1.01) lev:(0) [41] conv:(1.04)
+15. Sunflower_seed_oil=1 Onions=1 7416 ==> Wheat_bread_and_rolls=1 6404    <conf:(0.86)> lift:(1.03) lev:(0.02) [163] conv:(1.16)
+16. Onions=1 8081 ==> Wheat_bread_and_rolls=1 6964    <conf:(0.86)> lift:(1.02) lev:(0.02) [164] conv:(1.15)
+17. Onions=1 Carrots=1 7326 ==> Wheat_bread_and_rolls=1 6307    <conf:(0.86)> lift:(1.02) lev:(0.01) [142] conv:(1.14)
+18. Carrots=1 7529 ==> Wheat_bread_and_rolls=1 6461    <conf:(0.86)> lift:(1.02) lev:(0.01) [125] conv:(1.12)
+19. Wheat_bread_and_rolls=1 8131 ==> Onions=1 6964    <conf:(0.86)> lift:(1.02) lev:(0.02) [164] conv:(1.14)
+20. Sunflower_seed_oil=1 8406 ==> Wheat_bread_and_rolls=1 7115    <conf:(0.85)> lift:(1.01) lev:(0) [41] conv:(1.03)
+
